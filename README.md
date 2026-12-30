@@ -12,15 +12,7 @@ app_port: 7860
 
 ## The Alzheimer’s journey
 
-A common description of how the disease progresses. It is educational: people differ widely, and this platform does not assign a stage.
-
-```mermaid
-flowchart TD
-  A["Preclinical<br/>brain changes, no noticeable symptoms"] --> B["Mild cognitive impairment<br/>measurable decline, daily life largely independent"]
-  B --> C["Mild dementia<br/>memory and planning problems affect daily tasks"]
-  C --> D["Moderate dementia<br/>growing need for help with daily activities"]
-  D --> E["Severe dementia<br/>full-time care"]
-```
+ It is educational: people differ widely, and this platform does not assign a stage.
 
 Not everyone with mild cognitive impairment goes on to develop dementia, and it has causes other than Alzheimer’s disease. Background: [National Institute on Aging](https://www.nia.nih.gov/health/alzheimers-and-dementia).
 
