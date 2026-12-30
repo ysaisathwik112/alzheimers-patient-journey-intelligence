@@ -1,0 +1,89 @@
+{
+  "sklearn": "1.9.1",
+  "seed": 42,
+  "clinical_table": {
+    "all_features": {
+      "model": "random_forest",
+      "cv_auc": 0.955,
+      "test_n": 430,
+      "auc": 0.941,
+      "balanced_accuracy": 0.93,
+      "brier": 0.085
+    },
+    "without_assessments_and_symptoms": {
+      "model": "logistic",
+      "cv_auc": 0.534,
+      "test_n": 430,
+      "auc": 0.518,
+      "balanced_accuracy": 0.501,
+      "brier": 0.231
+    },
+    "assessments_and_symptoms_only": {
+      "model": "random_forest",
+      "cv_auc": 0.955,
+      "test_n": 430,
+      "auc": 0.942,
+      "balanced_accuracy": 0.946,
+      "brier": 0.056
+    }
+  },
+  "oasis": {
+    "n": 136,
+    "demented": 64,
+    "external_n": 198,
+    "external_positive": 100,
+    "demographics": {
+      "cv_auc": 0.646,
+      "cv_auc_sd": 0.099,
+      "external": {
+        "auc": 0.594,
+        "balanced_accuracy": 0.572,
+        "brier": 0.249
+      }
+    },
+    "assessment": {
+      "cv_auc": 0.878,
+      "cv_auc_sd": 0.057,
+      "external": {
+        "auc": 0.89,
+        "balanced_accuracy": 0.819,
+        "brier": 0.136
+      }
+    },
+    "mri": {
+      "cv_auc": 0.725,
+      "cv_auc_sd": 0.074,
+      "external": {
+        "auc": 0.729,
+        "balanced_accuracy": 0.678,
+        "brier": 0.217
+      }
+    },
+    "combined": {
+      "cv_auc": 0.892,
+      "cv_auc_sd": 0.047,
+      "external": {
+        "auc": 0.895,
+        "balanced_accuracy": 0.799,
+        "brier": 0.132
+      }
+    }
+  },
+  "dicom_images": {
+    "subjects": 24,
+    "per_class": {
+      "AD": 10,
+      "MCI": 10,
+      "NC": 4
+    },
+    "chance_balanced_accuracy": 0.333,
+    "pixels": {
+      "balanced_accuracy": 0.333,
+      "correct": 10
+    },
+    "acquisition_settings_only": {
+      "balanced_accuracy": 0.283,
+      "correct": 7
+    }
+  }
+}

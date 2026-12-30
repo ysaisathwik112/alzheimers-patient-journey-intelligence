@@ -1,0 +1,34 @@
+name: ci
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v6
+        with: { node-version: 24 }
+      - run: pip install -r backend/requirements.txt -r backend/requirements-model.txt -r experiments/requirements.txt playwright==1.63.0
+      - run: python -m pytest -q
+        working-directory: backend
+      - run: python -m pytest -q experiments
+      - run: sudo apt-get update && sudo apt-get install -y tesseract-ocr && pip install -r scripts/requirements.txt && pip install --no-deps nilearn==0.14.1 && python scripts/build_brain.py
+      - run: npm ci && npm run build
+        working-directory: frontend
+      - run: playwright install --with-deps chromium
+      - run: python -m pytest -q e2e
+
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12" }
+      - uses: actions/setup-node@v6
+        with: { node-version: 24 }
+      - run: python run.py --check
+        env:
+          DEMO_PASSWORD: ci-only-password-123

@@ -1,0 +1,17 @@
+node_modules/
+dist/
+*.db
+__pycache__/
+.env
+experiments/models/
+*.zip
+*.dcm
+data/
+mri_store/
+frontend/public/*.png
+.env.local
+.venv/
+.venv/
+.env
+.streamlit/secrets.toml
+streamlit_scans/

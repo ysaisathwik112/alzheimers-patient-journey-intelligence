@@ -1,0 +1,15 @@
+**/node_modules
+**/dist
+**/*.db
+**/__pycache__
+**/.env
+**/*.zip
+**/*.dcm
+data
+experiments
+**/mri_store
+docs
+**/.env.local
+**/.venv
+.venv
+**/.env

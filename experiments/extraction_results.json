@@ -1,0 +1,16 @@
+{
+  "documents": 500,
+  "seed": 42,
+  "precision": 0.528,
+  "recall": 0.384,
+  "extracted_share_by_style": {
+    "label_colon": 1.0,
+    "score_equals": 1.0,
+    "prose": 0.0,
+    "slash_date": 0.0,
+    "date_on_previous_line": 0.0,
+    "relative_history": 1.0,
+    "target_not_result": 1.0,
+    "not_done": 0.0
+  }
+}
